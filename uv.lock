@@ -1,5 +1,5 @@
 version = 1
-revision = 5
+revision = 3
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.14' and sys_platform == 'win32'",
@@ -792,6 +792,7 @@ dependencies = [
 dev = [
     { name = "pytest" },
     { name = "ruff" },
+    { name = "shapely" },
 ]
 pipeline = [
     { name = "openpyxl" },
@@ -808,6 +809,7 @@ requires-dist = [{ name = "subscout", git = "https://github.com/AdmcCarthy/core-
 dev = [
     { name = "pytest", specifier = ">=8" },
     { name = "ruff", specifier = ">=0.6" },
+    { name = "shapely", specifier = ">=2.2.0" },
 ]
 pipeline = [
     { name = "openpyxl", specifier = ">=3.1.5" },
