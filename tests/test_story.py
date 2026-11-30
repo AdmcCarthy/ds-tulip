@@ -168,9 +168,9 @@ def test_small_and_medium_fields(built):
     mid = [v for v, y in zip(sm, g["yr"], strict=True) if 2000 <= y <= 2014]
     assert _m(ledger, "sm_lo_0014") == pytest.approx(min(mid) * 1e6, rel=1e-5)
     assert _m(ledger, "sm_hi_0014") == pytest.approx(max(mid) * 1e6, rel=1e-5)
-    # "rose to X at the end of 2023 and has eased since"
+    # "rose to X by the latest month and is still rising"
     ipeak = max(range(len(sm)), key=lambda i: sm[i])
-    assert g["dates"][ipeak] == "2023-12" and sm[-1] < sm[ipeak]
+    assert g["dates"][ipeak] == g["dates"][-1] == "2026-09"
     assert _m(ledger, "sm_peak") == pytest.approx(sm[ipeak] * 1e6, rel=1e-5)
     # "held level to 2014": the whole range 2000-2014 sits below the 2023 peak by a wide margin
     assert max(mid) < 0.7 * sm[ipeak]

@@ -197,7 +197,7 @@ of what was left. Today they hold {{ sub_now | volume }}, {{ sub_share_now | pct
 Together they hold {{ sm_now | volume }} today, {{ sm_share_now | pct }} of the shelf: {{ small_now | volume }} in small fields
 and {{ medium_now | volume }} in medium ones. On the scale of the total they would be slivers, so the figure stretches the
 scale. From 2000 to 2014 the volume left in small and medium fields together stayed between {{ sm_lo_0014 | volume }} and {{ sm_hi_0014 | volume }}. It then rose to {{ sm_peak | volume }}
-at the end of 2023 and has eased since. Medium fields held more than small ones in every year from 2000.
+by the latest month and is still rising. Medium fields held more than small ones in every year from 2000.
 
 ```chart
 id: small_trio_stretched
@@ -206,7 +206,7 @@ type: custom
 module: figures/bulb_trio_stretched.js
 data: bulb
 state: { mode: colour }
-title: Small and medium fields held level to 2014, rose, and have eased since 2023
+title: Small and medium fields held level to 2014, then rose to 2026
 subtitle: Remaining volume per field, million Sm³ o.e., small and medium together, small alone and medium alone, on a stretched scale
 source: sodir
 confidence: derived
