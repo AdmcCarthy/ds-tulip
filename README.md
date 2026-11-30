@@ -25,7 +25,7 @@ uv run python scripts/fetch_sodir.py      # -> data/raw (Sodir FactPages + FactM
 uv run python scripts/build_data.py       # -> data/
 uv run subscout build . --out _site       # -> the page
 uv run python scripts/build_full.py _site # -> _site/full/: full-screen view for screenshots (?theme=dark, ?units=boe)
-uv run pytest                             # data checks + every quoted number
+uv run python -m pytest                             # data checks + every quoted number
 ```
 
 Pushing to `main` runs the tests, builds with SubScout (warnings fail the build) and deploys to Pages.
