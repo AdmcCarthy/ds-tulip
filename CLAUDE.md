@@ -44,7 +44,7 @@ McCarthy, petroleum geoscience domain expert. Follow SubScout's CLAUDE.md and st
 - Circle packing: sea → hub → field (hub parsed from Sodir development text, scripts/hubs.py); snapshots
   recoverable / left 1995 / 2005 / today; zoomable.
 - Now a SubScout story (v0.3.0 custom figures): story.md + story.py + figures/*.js; build with
-  `uv run subscout build . --out _site`; CI fails on build warnings. Every number in prose comes from
+  `uv run python -m subscout build . --out _site`; CI fails on build warnings. Every number in prose comes from
   story.py and has a test in tests/test_story.py (years typed in prose are asserted there too).
 - figures/bulb.js renders on Canvas with one pre-painted canvas per scroll state (opts.states) so steps
   only cross-fade; keep it that way or the perf gate (SubScout scripts/perf.py, 4x throttle) fails.
